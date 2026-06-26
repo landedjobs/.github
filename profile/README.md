@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 Landed
+<img src="https://static.b100x.ai/email/landed-wordmark.png" alt="Landed" width="340" />
 
 ### The job market is being rewritten. We help you land on the right side of it.
 
