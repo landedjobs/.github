@@ -18,9 +18,9 @@
 
 ## 🧭 What we're building
 
-"Product Manager" is becoming **AI Product Engineer**. "Marketer" is becoming **GTM Engineer**. Roles like **Forward-Deployed Engineer** and **Context Engineer** didn't exist two years ago. Roles that need AI skills now carry a **~56% wage premium**.
+"Product Manager" is becoming **AI Product Engineer**. "Marketer" is becoming **GTM Engineer**. Roles like **Forward-Deployed Engineer** and **Context Engineer** now have distinct hiring tracks, tools, and evidence expectations.
 
-**Landed** is your AI copilot for this new market — it scouts every AI-native opening, finds people who can **refer** you, drafts the message, preps you with company-specific mock interviews, and tracks every application end to end.
+**Landed** brings you daily AI-native matches, drafts answers for each application, and prepares you with courses and voice mock interviews.
 
 These open-source repos are our gift to job seekers: **curated job lists, interview prep, portfolio projects, and roadmaps** for the roles that are actually growing.
 
@@ -40,6 +40,7 @@ These open-source repos are our gift to job seekers: **curated job lists, interv
 | [GTM Engineer](https://github.com/landedjobs/gtm-engineer-jobs) | [RAG Engineer Questions](https://github.com/landedjobs/rag-engineer-interview-questions) | [AI Engineer Portfolio Projects](https://github.com/landedjobs/ai-engineer-portfolio-projects) |
 | [AI Product Engineer](https://github.com/landedjobs/ai-product-engineer-jobs) | [AI PM Interview Prep](https://github.com/landedjobs/ai-pm-interview-prep) | [AI Product Engineer Roadmap](https://github.com/landedjobs/ai-product-engineer-roadmap) |
 | [Forward-Deployed Engineer](https://github.com/landedjobs/forward-deployed-engineer-jobs) | | [Become a GTM Engineer](https://github.com/landedjobs/become-a-gtm-engineer) |
+| | | [AI Job Hunt OS](https://github.com/landedjobs/ai-job-hunt-os) |
 
 > ⭐ Star the repos that fit your path — the job lists refresh automatically.
 
